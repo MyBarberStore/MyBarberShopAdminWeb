@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://mystoreapi-production-6618.up.railway.app' // PRODUCCIÓN
+  apiUrl: 'https://mystore-api-vjpj.onrender.com' // PRODUCCIÓN
 };
